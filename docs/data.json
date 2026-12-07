@@ -2,7 +2,7 @@
   "meta": {
     "wo": "Braunschweig",
     "umkreis": 10,
-    "aktualisiert": "2026-12-06T14:26:49+00:00"
+    "aktualisiert": "2026-12-07T17:02:53+00:00"
   },
   "snapshots": [
     {
@@ -550,6 +550,10 @@
     },
     {
       "datum": "2026-12-06",
+      "werte": {}
+    },
+    {
+      "datum": "2026-12-07",
       "werte": {}
     }
   ]
